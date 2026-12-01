@@ -1,18 +1,23 @@
+
 class Solution {
-    public int[] twoSum(int[] nums, int target) {
-        HashMap<Integer,Integer>hs =new HashMap<>();
-
-        for(int i=0;i<nums.length;i++){
-           int complement=target-nums[i];
-            if(hs.containsKey(complement)){
-                return new int[]{hs.get(complement),i};
-                
+    public int[] twoSum(int[] nums, int target) 
+    {
+        int[] result = new int[2];
+        for(int i=0;i<nums.length;i++)
+        {
+            
+            int b = target - nums[i];
+            for(int j= 0;j<nums.length;j++)
+            {
+                if(i==j)continue;
+                else if(nums[j] == b)
+                {
+                    result[0] = i;
+                    result[1] = j;
+                    break;
+                }
             }
-            else{
-                hs.put(nums[i],i);
-            }
-
         }
-        return new int[]{0,0};
+        return result;
     }
 }
