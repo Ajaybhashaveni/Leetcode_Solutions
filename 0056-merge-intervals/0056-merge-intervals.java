@@ -1,43 +1,25 @@
-import java.util.Arrays;
+import java.util.*;
 
 class Solution {
     public int[][] merge(int[][] intervals) {
 
         Arrays.sort(intervals, (a, b) -> a[0] - b[0]);
 
-        int[][] nums = new int[intervals.length][2];
-
-        int k = 0;
+        ArrayList<int[]> list = new ArrayList<>();
 
         for (int i = 0; i < intervals.length; i++) {
 
-            if (k == 0) {
-                nums[k][0] = intervals[i][0];
-                nums[k][1] = intervals[i][1];
-                k++;
-            }
+            if (list.isEmpty() || list.get(list.size()-1)[1] < intervals[i][0]) {
 
-            else {
+                list.add(intervals[i]);
 
-                if (nums[k-1][1] >= intervals[i][0]) {
+            } else {
 
-                    nums[k-1][1] = Math.max(
-                        nums[k-1][1],
-                        intervals[i][1]
-                    );
-
-                }
-
-                else {
-
-                    nums[k][0] = intervals[i][0];
-                    nums[k][1] = intervals[i][1];
-
-                    k++;
-                }
+                list.get(list.size()-1)[1] =
+                    Math.max(list.get(list.size()-1)[1], intervals[i][1]);
             }
         }
 
-        return Arrays.copyOf(nums, k);
+        return list.toArray(new int[list.size()][]);
     }
 }
