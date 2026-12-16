@@ -8,27 +8,25 @@ class Solution {
         int water=0;
 
         while(left<right){
-          
-            if (height[left] < height[right]) {
-            if(height[left]>=leftmax){
-                leftmax=height[left];
+            if(height[left]<height[right]){
+                if(height[left]>leftmax){
+                    leftmax=height[left];
+                }
+                else{
+                    water+=leftmax-height[left];
+                }
+                left++;
             }
             else{
-                water+=leftmax-height[left];
+                if(height[right]>rightmax){
+                    rightmax=height[right];
+                }
+                else{
+                    water+=rightmax-height[right];
+                }
+                right--;
             }
-            left++;
         }
-        else{
-            if(height[right]>=rightmax){
-                rightmax=height[right];
-            }
-            else{
-                water+=rightmax-height[right];
-            }
-            right--;
-        }
-    }
         return water;
-        
     }
 }
