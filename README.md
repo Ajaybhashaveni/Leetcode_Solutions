@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Ajaybhashaveni/Leetcode_Solutions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Ajaybhashaveni/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Ajaybhashaveni/Leetcode_Solutions/tree/master/0075-sort-colors) |
+| [0680-valid-palindrome-ii](https://github.com/Ajaybhashaveni/Leetcode_Solutions/tree/master/0680-valid-palindrome-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -95,4 +96,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ajaybhashaveni/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
+| [0680-valid-palindrome-ii](https://github.com/Ajaybhashaveni/Leetcode_Solutions/tree/master/0680-valid-palindrome-ii) |
+## String
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/Ajaybhashaveni/Leetcode_Solutions/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
