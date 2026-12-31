@@ -12,16 +12,14 @@ class Solution {
         }
         return true;
     }
-    public boolean isPalindrome(String s,int left , int right){
-        
+    public boolean isPalindrome(String s, int left,int right){
         while(left<right){
-             if(s.charAt(left)!=s.charAt(right)){
+           if(s.charAt(left)!=s.charAt(right)){
                 return false;
-             }
-             left++;
-             right--;
+            }
+            left++;
+            right--;
         }
-
-     return true;
+        return true;
     }
 }
